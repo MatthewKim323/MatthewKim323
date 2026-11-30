@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-28",
+  "updatedOn": "2026-11-30",
   "source": "GitHub GraphQL contribution calendar; languages from owned public non-fork repositories",
   "period": {
-    "from": "2025-11-23",
-    "to": "2026-11-28"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
-  "total": 8188,
-  "activeDays": 350,
+  "total": 8290,
+  "activeDays": 346,
   "longestStreak": 109,
   "publicRepositories": 48,
   "languages": [
@@ -78,41 +78,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 1,
-      "weekday": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 1,
-      "weekday": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 1,
-      "weekday": 2
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-11-27",
-      "count": 1,
-      "weekday": 4
-    },
-    {
-      "date": "2025-11-28",
-      "count": 1,
-      "weekday": 5
-    },
-    {
-      "date": "2025-11-29",
-      "count": 1,
-      "weekday": 6
-    },
     {
       "date": "2025-11-30",
       "count": 1,
@@ -1805,7 +1770,7 @@
     },
     {
       "date": "2026-11-03",
-      "count": 98,
+      "count": 99,
       "weekday": 2
     },
     {
@@ -1855,7 +1820,7 @@
     },
     {
       "date": "2026-11-13",
-      "count": 168,
+      "count": 170,
       "weekday": 5
     },
     {
@@ -1870,7 +1835,7 @@
     },
     {
       "date": "2026-11-16",
-      "count": 27,
+      "count": 28,
       "weekday": 1
     },
     {
@@ -1880,7 +1845,7 @@
     },
     {
       "date": "2026-11-18",
-      "count": 9,
+      "count": 10,
       "weekday": 3
     },
     {
@@ -1915,7 +1880,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 61,
+      "count": 68,
       "weekday": 3
     },
     {
@@ -1925,13 +1890,23 @@
     },
     {
       "date": "2026-11-27",
-      "count": 9,
+      "count": 21,
       "weekday": 5
     },
     {
       "date": "2026-11-28",
-      "count": 212,
+      "count": 228,
       "weekday": 6
+    },
+    {
+      "date": "2026-11-29",
+      "count": 54,
+      "weekday": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 14,
+      "weekday": 1
     }
   ]
 }
