@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-05",
+  "updatedOn": "2026-12-07",
   "source": "GitHub GraphQL contribution calendar; languages from owned public non-fork repositories",
   "period": {
-    "from": "2025-11-30",
-    "to": "2026-12-05"
+    "from": "2025-12-07",
+    "to": "2026-12-07"
   },
-  "total": 9322,
-  "activeDays": 351,
+  "total": 9483,
+  "activeDays": 347,
   "longestStreak": 109,
   "publicRepositories": 48,
   "languages": [
@@ -78,41 +78,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 1,
-      "weekday": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 1,
-      "weekday": 1
-    },
-    {
-      "date": "2025-12-02",
-      "count": 1,
-      "weekday": 2
-    },
-    {
-      "date": "2025-12-03",
-      "count": 1,
-      "weekday": 3
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-12-05",
-      "count": 1,
-      "weekday": 5
-    },
-    {
-      "date": "2025-12-06",
-      "count": 1,
-      "weekday": 6
-    },
     {
       "date": "2025-12-07",
       "count": 1,
@@ -1480,7 +1445,7 @@
     },
     {
       "date": "2026-09-06",
-      "count": 22,
+      "count": 21,
       "weekday": 0
     },
     {
@@ -1930,8 +1895,18 @@
     },
     {
       "date": "2026-12-05",
-      "count": 4,
+      "count": 154,
       "weekday": 6
+    },
+    {
+      "date": "2026-12-06",
+      "count": 4,
+      "weekday": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 14,
+      "weekday": 1
     }
   ]
 }
