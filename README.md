@@ -124,7 +124,7 @@ a ucsb schedule builder: xgboost over 104k course rows and 17 years of grades, p
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img src="./assets/activity-light.svg" width="760" alt="10,712 contributions across 348 active days in the displayed period.">
+  <img src="./assets/activity-light.svg" width="760" alt="10,746 contributions across 349 active days in the displayed period.">
 </picture>
 
 <picture>
