@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-25",
+  "updatedOn": "2026-12-26",
   "source": "GitHub GraphQL contribution calendar; languages from owned public non-fork repositories",
   "period": {
     "from": "2025-12-21",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
   },
-  "total": 12639,
-  "activeDays": 352,
+  "total": 12674,
+  "activeDays": 353,
   "longestStreak": 109,
   "publicRepositories": 48,
   "languages": [
@@ -1925,8 +1925,13 @@
     },
     {
       "date": "2026-12-25",
-      "count": 35,
+      "count": 53,
       "weekday": 5
+    },
+    {
+      "date": "2026-12-26",
+      "count": 17,
+      "weekday": 6
     }
   ]
 }
