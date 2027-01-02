@@ -124,7 +124,7 @@ a ucsb schedule builder: xgboost over 104k course rows and 17 years of grades, p
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img src="./assets/activity-light.svg" width="760" alt="14,081 contributions across 352 active days in the displayed period.">
+  <img src="./assets/activity-light.svg" width="760" alt="14,508 contributions across 352 active days in the displayed period.">
 </picture>
 
 <picture>
@@ -132,4 +132,4 @@ a ucsb schedule builder: xgboost over 104k course rows and 17 years of grades, p
   <img src="./assets/languages-light.svg" width="760" alt="Language bytes across owned public non-fork repositories.">
 </picture>
 
-<sub>GitHub-reported activity · public repository language bytes · refreshed 2027-01-01</sub>
+<sub>GitHub-reported activity · public repository language bytes · refreshed 2027-01-02</sub>
